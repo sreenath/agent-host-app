@@ -30,7 +30,7 @@ describe('AgentService (API & Mock Fallback)', () => {
         author: 'book_and_bill_agent',
         content: {
           role: 'model',
-          parts: [{ text: 'Hello, welcome to Tony & Guy Saloon! How can I help you today?' }]
+          parts: [{ text: 'Hello, welcome to Tony & Guy Salon! How can I help you today?' }]
         }
       }
     ];
@@ -49,7 +49,7 @@ describe('AgentService (API & Mock Fallback)', () => {
     const service = AgentService.getInstance();
     const response = await service.sendMessage('Hello');
 
-    expect(response).toBe('Hello, welcome to Tony & Guy Saloon! How can I help you today?');
+    expect(response).toBe('Hello, welcome to Tony & Guy Salon! How can I help you today?');
     expect(service.getConnectionMode()).toBe('online');
     expect(fetchMock).toHaveBeenCalledTimes(2);
 

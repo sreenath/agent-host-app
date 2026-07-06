@@ -135,7 +135,7 @@ export class AgentService {
 
     // Greeting
     if (normalizedText.trim() === '' || normalizedText.includes('hello') || normalizedText.includes('hi') || normalizedText.includes('hey')) {
-      return `Welcome to Tony & Guy Saloon! 🌟 I am your AI Stylist Assistant.
+      return `Welcome to Tony & Guy Salon! 🌟 I am your AI Stylist Assistant.
 
 I can help you:
 1. 📅 **Book appointments** (with Alice, Bob, or Charlie)
@@ -202,7 +202,7 @@ Once you provide these details, I will check the slot availability and confirm!`
 
 I have simulated a quote statement for you:
 - **Client**: Demo Guest
-- **Salon**: Tony & Guy Saloon
+- **Salon**: Tony & Guy Salon
 - **Estimated Service**: Haircut & Styling & Hair Coloring
 - **Total Estimated Cost**: $120.00
 

@@ -1,12 +1,12 @@
-# Tony & Guy Saloon Mockup Website Specification
+# Tony & Guy Salon Mockup Website Specification
 
-This specification documents the requirements, design, and implementation details for the Tony & Guy Saloon dummy website and AI Agent chat host application. Any AI agent should be able to regenerate this application based on this spec.
+This specification documents the requirements, design, and implementation details for the Tony & Guy Salon dummy website and AI Agent chat host application. Any AI agent should be able to regenerate this application based on this spec.
 
 ---
 
 ## 1. Project Overview
 
-- **Business Name**: Tony & Guy Saloon (Premium Branded Hair & Styling Salon)
+- **Business Name**: Tony & Guy Salon (Premium Branded Hair & Styling Salon)
 - **Goal**: Create a high-end, stylish, single-page application (SPA) that showcases the salon's services, stylists, and integrates a chat widget on the bottom right.
 - **AI Agent Integration**: The chat widget connects to a separate AI Agent built using the Google Agent Development Kit (ADK) in the `book-and-bill` project.
 
@@ -119,7 +119,7 @@ The client interacts with the local Google ADK Agent server running on `http://l
 If the local ADK server is not running or returns a connection error:
 - The widget switches into **"Mock Mode"** (visual status badge turns amber: "Demo Mode").
 - A mock service intercepts queries and simulates typing effects, yielding responses:
-  - Greet on session open: "Welcome to Tony & Guy Saloon! I am your AI assistant. I can help you book appointments, list services, check availability, or create invoices. What can I do for you today?"
+  - Greet on session open: "Welcome to Tony & Guy Salon! I am your AI assistant. I can help you book appointments, list services, check availability, or create invoices. What can I do for you today?"
   - If user mentions "book", "appointment", "alice", "bob", "charlie", or "haircut": responds with realistic booking flow steps (asking for service, date/time, customer name, and confirming details).
   - If user asks for invoices/billing: responds with a mock invoice creation and links to download a sample invoice PDF.
 

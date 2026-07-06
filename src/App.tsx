@@ -17,7 +17,7 @@ export default function App() {
   const [messages, setMessages] = useState<Message[]>([
     {
       sender: 'agent',
-      text: `Welcome to Tony & Guy Saloon! 🌟 I am your AI Stylist Assistant.
+      text: `Welcome to Tony & Guy Salon! 🌟 I am your AI Stylist Assistant.
 
 I can help you:
 1. 📅 **Book appointments** (with Alice, Bob, or Charlie)
@@ -117,7 +117,7 @@ What can I create or schedule for you today?`
       {/* Hero Section */}
       <header id="home" className="hero" style={{ backgroundImage: `url(${salonInterior})` }}>
         <div className="hero-content">
-          <p className="hero-subtitle">Est. London 1963</p>
+          <p className="hero-subtitle">Est. Melbourne 1963</p>
           <h1 className="hero-title">Sculpting Your <em>Identity</em>.</h1>
           <p className="hero-desc">
             Experience premium British hairdressing and couture styling. Our elite stylists deliver 
@@ -348,7 +348,7 @@ What can I create or schedule for you today?`
       {/* Footer */}
       <footer className="footer">
         <h3 className="footer-logo">TONY & GUY</h3>
-        <p className="footer-copy">© 2026 Tony & Guy Saloon. For demonstration purposes only. Powered by Google ADK AI Agent.</p>
+        <p className="footer-copy">© 2026 Tony & Guy Salon. For demonstration purposes only. Powered by Google ADK AI Agent.</p>
       </footer>
 
       {/* Floating Chat Widget */}
